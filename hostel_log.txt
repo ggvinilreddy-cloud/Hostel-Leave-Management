@@ -1,0 +1,7 @@
+[2026-12-08 12:01:32] SYSTEM START (20 students, 0 leave records)
+[2026-12-08 12:59:23] APPLY leave=1 student=101 (Aarav Sharma) 12/12/2026-13/12/2026 days=2 type=Casual reason="to attend function"
+[2026-12-08 13:00:13] WARDEN LOGIN
+[2026-12-08 13:04:43] APPROVE leave=1 student=101 days=2 new_balance=10
+[2026-12-08 13:06:04] APPLY REFUSED student=101 (Aarav Sharma) 12/12/2026-13/12/2026 type=Medical: Overlaps with leave #1 (12/12/2026 - 13/12/2026, APPROVED).
+[2026-12-08 13:07:29] SYSTEM START (20 students, 1 leave records)
+[2026-12-08 13:07:55] SYSTEM START (20 students, 1 leave records)
